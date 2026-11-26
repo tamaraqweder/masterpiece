@@ -1,0 +1,348 @@
+/* ==============================
+   Manage Users Page
+============================== */
+
+.users-page {
+    width: 100%;
+    padding: 10px 0;
+    min-width: 0;
+}
+
+.users-page * {
+    box-sizing: border-box;
+}
+
+
+/* ==============================
+   Page Header
+============================== */
+
+.users-page .nx-page-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.users-page .nx-page-header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.users-page .nx-page-header p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   Users Panel
+============================== */
+
+.users-panel {
+    background: var(--nx-card, #ffffff);
+    border: 1px solid var(--nx-border, #e5e5e5);
+    border-radius: 16px;
+    padding: 24px;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+
+/* ==============================
+   Search and Filters
+============================== */
+
+.users-filters {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 25px;
+}
+
+.filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    flex: 1;
+    min-width: 130px;
+}
+
+.filter-field label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.filter-field input,
+.filter-field select {
+    width: 100%;
+    height: 42px;
+    padding: 10px 12px;
+    border: 1px solid var(--nx-border, #dedede);
+    border-radius: 8px;
+    background: var(--nx-card, #ffffff);
+    color: inherit;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.filter-field input:focus,
+.filter-field select:focus {
+    border-color: var(--nx-primary, #f04432);
+}
+
+
+/* ==============================
+   Filter Buttons
+============================== */
+
+.apply-btn,
+.reset-btn {
+    height: 42px;
+    padding: 0 20px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.apply-btn {
+    background: var(--nx-primary, #f04432);
+    color: white;
+    border: none;
+}
+
+.apply-btn:hover {
+    background: var(--nx-primary-hover, #d93626);
+}
+
+.reset-btn {
+    background: transparent;
+    color: inherit;
+    border: 1px solid var(--nx-border, #dedede);
+}
+
+.reset-btn:hover {
+    background: rgba(128, 128, 128, 0.1);
+}
+
+
+/* ==============================
+   Users Table
+============================== */
+
+.users-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--nx-border, #e5e5e5);
+    border-radius: 12px;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+    text-align: left;
+    font-size: 13px;
+}
+
+.users-table thead {
+    background: rgba(128, 128, 128, 0.08);
+}
+
+.users-table th {
+    padding: 16px 14px;
+    font-weight: 600;
+    font-size: 12px;
+    border-bottom: 1px solid var(--nx-border, #e5e5e5);
+}
+
+.users-table td {
+    padding: 16px 14px;
+    border-bottom: 1px solid var(--nx-border, #eeeeee);
+    vertical-align: middle;
+}
+
+.users-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.users-table tbody tr:hover {
+    background: rgba(128, 128, 128, 0.04);
+}
+
+.users-table td[colspan] {
+    text-align: center;
+    padding: 35px;
+    color: #888;
+}
+
+
+/* ==============================
+   User Status
+============================== */
+
+.user-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.status-active {
+    background: #e0f2e9;
+    color: #17613f;
+}
+
+.status-pending {
+    background: #fff3d6;
+    color: #946200;
+}
+
+.status-rejected {
+    background: #ffebe7;
+    color: #a52d20;
+}
+
+
+/* ==============================
+   Delete Button
+============================== */
+
+.delete-btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    background: #ffebe7;
+    color: #a52d20;
+    border: 1px solid #f04432;
+}
+
+.delete-btn:hover {
+    background: #f04432;
+    color: white;
+}
+
+.delete-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* ==============================
+   Pagination
+============================== */
+
+.users-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 24px;
+}
+
+#paginationInfo {
+    font-size: 13px;
+    color: #777;
+}
+
+#paginationLinks {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#paginationLinks button {
+    min-width: 36px;
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid var(--nx-border, #dedede);
+    border-radius: 8px;
+    background: var(--nx-card, #ffffff);
+    color: inherit;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#paginationLinks button:hover:not(:disabled) {
+    border-color: var(--nx-primary, #f04432);
+    color: var(--nx-primary, #f04432);
+}
+
+#paginationLinks button.active,
+#paginationLinks button.active:hover {
+    background: var(--nx-primary, #f04432);
+    border-color: var(--nx-primary, #f04432);
+    color: white;
+}
+
+#paginationLinks button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+
+/* ==============================
+   Responsive Design
+============================== */
+
+@media (max-width: 1200px) {
+
+    .filter-field {
+        flex: 1 1 150px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .users-panel {
+        padding: 16px;
+    }
+
+    .users-page .nx-page-header h1 {
+        font-size: 24px;
+    }
+
+    .filter-field {
+        flex: 1 1 45%;
+    }
+
+    .apply-btn,
+    .reset-btn {
+        flex: 1;
+    }
+
+    .users-pagination {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .filter-field {
+        flex: 1 1 100%;
+    }
+
+    .users-panel {
+        padding: 12px;
+    }
+}

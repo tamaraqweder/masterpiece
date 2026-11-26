@@ -1,0 +1,378 @@
+/* Page */
+
+.slots-page {
+    width: 100%;
+    min-width: 0;
+}
+
+.slots-page * {
+    box-sizing: border-box;
+}
+
+
+/* Panels */
+
+.slots-panel {
+    background: var(--nx-card, #ffffff);
+    border: 1px solid var(--nx-border, #e5e7eb);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    min-width: 0;
+}
+
+.slots-panel h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 22px;
+}
+
+
+/* Forms */
+
+.slots-form {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: end;
+}
+
+.slots-filters {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: end;
+    margin-bottom: 24px;
+}
+
+.slot-field {
+    min-width: 0;
+}
+
+.slot-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.slot-field input,
+.slot-field select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--nx-border, #e5e7eb);
+    border-radius: 8px;
+    background: var(--nx-card, #ffffff);
+    color: inherit;
+    font-size: 14px;
+}
+
+.slot-field input:focus,
+.slot-field select:focus {
+    outline: 2px solid var(--nx-primary, #27875f);
+    outline-offset: 1px;
+}
+
+
+/* Buttons */
+
+.slot-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.slots-panel button {
+    border: none;
+    border-radius: 7px;
+    min-height: 40px;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+.slots-panel button[hidden] {
+    display: none;
+}
+
+.slots-panel button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.slots-panel .apply-btn {
+    background: var(--nx-primary, #27875f);
+    color: #ffffff;
+}
+
+.slots-panel .apply-btn:hover {
+    background: var(--nx-primary-hover, #206f4f);
+}
+
+.slots-panel .reset-btn {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+
+/* Table */
+
+.slots-table-wrapper {
+    width: 100%;
+    min-width: 0;
+}
+
+.slots-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.slots-table th,
+.slots-table td {
+    padding: 16px 12px;
+    text-align: left;
+    font-size: 14px;
+    border-bottom: 1px solid var(--nx-border, #e5e7eb);
+}
+
+.slots-table th {
+    background: #f8f9fa;
+    color: #374151;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.slots-table tbody tr:hover {
+    background: #fafafa;
+}
+
+.slots-table td[colspan] {
+    text-align: center;
+    padding: 24px;
+}
+
+
+/* Status */
+
+.slot-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.slot-status.status-available {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.slot-status.status-closed {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* Actions */
+
+.slots-panel .edit-btn {
+    background: #eff6ff;
+    color: #2563eb;
+    margin: 3px;
+}
+
+.slots-panel .edit-btn:hover {
+    background: #dbeafe;
+}
+
+.slots-panel .delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+    margin: 3px;
+}
+
+.slots-panel .delete-btn:hover {
+    background: #fecaca;
+}
+
+
+/* Pagination */
+
+.slots-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 24px;
+    font-size: 14px;
+}
+
+.slots-page #paginationLinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.slots-page #paginationLinks button {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.slots-page #paginationLinks button.active {
+    background: var(--nx-primary, #27875f);
+    color: #ffffff;
+}
+
+
+/* Success Notification */
+
+.success-toast {
+    position: fixed;
+    top: 85px;
+    right: 20px;
+    max-width: calc(100vw - 40px);
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #86efac;
+    border-radius: 10px;
+    padding: 16px 22px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    z-index: 9999;
+    pointer-events: none;
+}
+
+
+/* Tablet */
+
+@media (max-width: 1100px) {
+
+    .slots-form,
+    .slots-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 900px) {
+
+    .slots-panel {
+        padding: 16px;
+    }
+
+    .slots-table,
+    .slots-table tbody {
+        display: block;
+        width: 100%;
+    }
+
+    .slots-table thead {
+        display: none;
+    }
+
+    .slots-table tbody tr {
+        display: block;
+        border: 1px solid var(--nx-border, #e5e7eb);
+        border-radius: 10px;
+        margin-bottom: 16px;
+        padding: 12px;
+    }
+
+    .slots-table tbody td {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+        width: 100%;
+        padding: 12px 4px;
+        text-align: right;
+    }
+
+    .slots-table tbody td::before {
+        content: attr(data-label);
+        font-size: 13px;
+        font-weight: 600;
+        color: #6b7280;
+        text-align: left;
+    }
+
+    .slots-table tbody td:last-child {
+        border-bottom: none;
+    }
+
+    .slots-table tbody td.slot-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .slots-table tbody td.slot-actions::before {
+        grid-column: 1 / -1;
+    }
+
+    .slots-table .edit-btn,
+    .slots-table .delete-btn {
+        width: 100%;
+        margin: 0;
+        min-height: 44px;
+    }
+
+    .slots-table td[colspan] {
+        display: block;
+        text-align: center;
+    }
+
+    .slots-table td[colspan]::before {
+        display: none;
+    }
+}
+
+
+/* Responsive Notification */
+
+@media (max-width: 600px) {
+
+    .success-toast {
+        right: 15px;
+        left: 15px;
+        max-width: none;
+        text-align: center;
+        padding: 14px;
+    }
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+
+    .slots-form,
+    .slots-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .slots-panel {
+        padding: 14px;
+    }
+
+    .slot-form-actions button {
+        flex: 1;
+    }
+
+    .slots-pagination {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

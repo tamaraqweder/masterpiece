@@ -1,0 +1,4 @@
+/* Smart Queue responsive overrides */
+@media(max-width:1023px){.nx-grid--stats,.nx-grid--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.nx-dashboard__main{padding:20px 16px}.nx-page-header{flex-wrap:wrap}.nx-grid--2,.nx-grid--3,.nx-grid--stats{grid-template-columns:minmax(0,1fr)}.nx-container{width:calc(100% - 32px)}.nx-topbar{padding-inline:16px}.nx-table-wrapper{overflow-x:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

@@ -1,0 +1,176 @@
+
+:root {
+    --nx-font-body: 'Inter', 'Noto Sans Arabic', sans-serif;
+    --nx-font-heading: 'Manrope', 'Noto Sans Arabic', sans-serif;
+
+    /* Font Sizes */
+    --nx-text-xs: 12px;
+    --nx-text-sm: 14px;
+    --nx-text-base: 16px;
+    --nx-text-lg: 18px;
+    --nx-text-xl: 20px;
+    --nx-text-2xl: 24px;
+    --nx-text-3xl: 30px;
+    --nx-text-4xl: 36px;
+
+    /* Font Weights */
+    --nx-weight-regular: 400;
+    --nx-weight-medium: 500;
+    --nx-weight-semibold: 600;
+    --nx-weight-bold: 700;
+    --nx-weight-extrabold: 800;
+}
+
+/* Global Typography */
+
+html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    margin: 0;
+    font-family: var(--nx-font-body);
+    font-size: var(--nx-text-base);
+    font-weight: var(--nx-weight-regular);
+    line-height: 1.6;
+    color: var(--nx-text);
+    background-color: var(--nx-bg);
+}
+
+/* Headings */
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    font-family: var(--nx-font-heading);
+    font-weight: var(--nx-weight-bold);
+    line-height: 1.3;
+    color: var(--nx-text);
+}
+
+h1 {
+    font-size: var(--nx-text-4xl);
+}
+
+h2 {
+    font-size: var(--nx-text-3xl);
+}
+
+h3 {
+    font-size: var(--nx-text-2xl);
+}
+
+h4 {
+    font-size: var(--nx-text-xl);
+}
+
+h5 {
+    font-size: var(--nx-text-lg);
+}
+
+h6 {
+    font-size: var(--nx-text-base);
+}
+
+/* Paragraphs */
+
+p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+small {
+    font-size: var(--nx-text-xs);
+}
+
+/* Links */
+
+a {
+    color: var(--nx-primary);
+    text-decoration: none;
+    transition: color var(--nx-duration-fast) var(--nx-ease);
+}
+
+a:hover {
+    color: var(--nx-primary-hover);
+}
+
+/* Form Typography */
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    font-weight: var(--nx-weight-semibold);
+}
+
+/* Text Utilities */
+
+.nx-text-primary {
+    color: var(--nx-primary);
+}
+
+.nx-text-secondary {
+    color: var(--nx-text-secondary);
+}
+
+.nx-text-muted {
+    color: var(--nx-text-muted);
+}
+
+.nx-text-accent {
+    color: var(--nx-accent);
+}
+
+.nx-text-sm {
+    font-size: var(--nx-text-sm);
+}
+
+.nx-text-xs {
+    font-size: var(--nx-text-xs);
+}
+
+.nx-text-bold {
+    font-weight: var(--nx-weight-bold);
+}
+
+.nx-text-semibold {
+    font-weight: var(--nx-weight-semibold);
+}
+
+/* Arabic Support */
+
+html[lang="ar"] body,
+[dir="rtl"] {
+    font-family: 'Noto Sans Arabic', sans-serif;
+}
+
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5,
+[dir="rtl"] h6 {
+    font-family: 'Noto Sans Arabic', sans-serif;
+}
+
+/* Responsive Typography */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+}
