@@ -199,9 +199,9 @@ class DashboardController extends Controller
             });
 
 
-        $revenueLabels = [];
+        $revenueLabels = []; //للتواريخ
 
-        $revenueValues = [];
+        $revenueValues = [];  //للمبالغ
 
 
         if ($period === 'all') {

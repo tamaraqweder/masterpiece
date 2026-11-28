@@ -20,7 +20,10 @@
 
     @include('layouts.dashboard.partials.app-compat-styles')
     @include('layouts.dashboard.partials.shell-styles')
-        @vite('resources/js/app.js')
+
+    <link rel="stylesheet" href="{{ asset('css/app.css') }}">
+    <script src="{{ asset('js/app.js') }}" defer></script>
+
     @stack('styles')
 </head>
 
@@ -42,6 +45,9 @@
     </div>
 
     @include('layouts.dashboard.partials.shell-script')
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.2/dist/chart.umd.min.js"></script>
 
     @stack('scripts')
 

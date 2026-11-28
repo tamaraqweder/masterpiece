@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             if (result.errors) {
                 throw new Error(
-                    Object.values(result.errors).flat().join('\n')
+                    Object.values(result.errors).flat().join('\n') //تحويل الاخطاء الجايه من لارافيل الى نص واحد مرتب
                 );
             }
 
